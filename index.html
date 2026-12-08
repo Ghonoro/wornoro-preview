@@ -3356,7 +3356,7 @@ function openProfile(id){
     if(authState.signedIn&&authState.user){
       const u=authState.user;
       let imported=false;try{imported=localStorage.getItem('wornoro-imported')==='1';}catch(e){}
-      v.innerHTML='<div class="card"><div class="row"><img class="avatar" src="'+avatarSrcFor(u)+'" alt="" style="width:72px;height:72px"><div class="grow"><h2 style="margin:0">'+esc(u.display_name)+' <span class="pill">Real registered user</span>'+(u.role!=='user'?' <span class="pill">'+esc(u.role)+'</span>':'')+'</h2><small>@'+esc(u.handle)+' · '+esc(u.profile_type)+'</small></div></div>'
+      v.innerHTML='<div class="card"><div class="row"><img class="avatar" src="'+avatarSrcFor(u)+'" alt="" style="width:72px;height:72px"><div class="grow"><h2 style="margin:0">'+esc(u.display_name)+' <span class="pill">Real registered user</span></h2><small>@'+esc(u.handle)+' · '+esc(u.profile_type)+'</small></div></div>'
         +(u.bio?'<p class="muted mt">'+esc(u.bio)+'</p>':'')
         +(u.website?'<p class="muted"><a href="'+esc(u.website)+'">'+esc(u.website)+'</a></p>':'')
         +(u.location?'<p class="muted">'+esc(u.location)+'</p>':'')
